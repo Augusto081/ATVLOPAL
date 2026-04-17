@@ -1,0 +1,9 @@
+const prompt = require('prompt-sync')();
+
+let nota = parseFloat(prompt("Digite uma nota entre 0 e 10: "));
+
+while (nota < 0 || nota > 10 || isNaN(nota)) {
+    nota = parseFloat(prompt("Valor inválido. Digite uma nota entre 0 e 10: "));
+}
+
+console.log("Nota válida registrada: " + nota);
